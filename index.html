@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Competitive Analysis Report</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* General Styles */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111827; /* Dark gray background */
+            color: #d1d5db; /* Light gray text */
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+        }
+
+        /* Main Card Container */
+        .report-container {
+            width: 100%;
+            max-width: 900px;
+            background-color: #1f2937; /* Slightly lighter gray card background */
+            border-radius: 12px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+            margin-bottom: 40px;
+        }
+
+        /* Header */
+        .header {
+            background-color: #2563eb; /* Medium blue accent color */
+            padding: 24px 32px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .header p {
+            margin-top: 4px;
+            font-size: 0.9rem;
+            color: #bfdbfe;
+        }
+
+        /* Content Sections */
+        .content {
+            padding: 32px;
+        }
+
+        .section {
+            margin-bottom: 32px;
+        }
+
+        .section h2 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #ffffff;
+            border-bottom: 2px solid #374151;
+            padding-bottom: 8px;
+            margin-bottom: 16px;
+        }
+
+        /* Metrics/Summary Boxes */
+        .metric-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .metric-box {
+            background-color: #374151;
+            padding: 16px;
+            border-radius: 8px;
+        }
+
+        .metric-box p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #9ca3af;
+        }
+
+        .metric-box .value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-top: 4px;
+        }
+
+        /* Color Utility Classes */
+        .text-green-400 {
+            color: #4ade80; /* For positive/advantageous numbers */
+        }
+
+        .text-red-400 {
+            color: #f87171; /* For negative/reduction numbers */
+        }
+
+        /* Tables */
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+
+        .data-table th, .data-table td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #374151;
+        }
+
+        .data-table th {
+            background-color: #374151; /* Dark header */
+            font-weight: 600;
+            color: #ffffff;
+        }
+
+        .data-table tbody tr:nth-child(even) {
+            background-color: #2d3748; /* Alternating row color */
+        }
+
+        .data-table tbody tr:hover {
+            background-color: #374151;
+        }
+        
+        /* Action Buttons */
+        .action-bar {
+            padding: 16px 32px;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            border-top: 1px solid #374151;
+            background-color: #1f2937;
+        }
+
+        .button {
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            text-align: center;
+            transition: background-color 0.3s ease;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background-color: #2563eb;
+            color: #ffffff;
+        }
+
+        .btn-primary:hover {
+            background-color: #1d4ed8;
+        }
+
+        .btn-secondary {
+            background-color: #4b5563;
+            color: #ffffff;
+            margin-left: 10px;
+        }
+
+        .btn-secondary:hover {
+            background-color: #374151;
+        }
+
+        /* Call to Action */
+        .cta-section {
+            background-color: #374151;
+            padding: 32px;
+            text-align: center;
+            border-radius: 0 0 12px 12px;
+            margin-top: 32px;
+        }
+
+        .cta-section h3 {
+            font-size: 1.25rem;
+            margin-bottom: 16px;
+            color: #ffffff;
+        }
+
+        /* List Styling */
+        .key-insights-list {
+            list-style-type: disc;
+            margin-left: 20px;
+            padding-left: 0;
+        }
+        .key-insights-list li {
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+        
+        .you-highlight {
+            font-weight: 700;
+            background-color: #2d3748;
+        }
+        .competitor-highlight {
+             color: #9ca3af;
+        }
+    </style>
+</head>
+<body>
+
+<div class="report-container">
+    
+    <div class="header">
+        <h1>Bulldog II 15mm Angled TRV & Lock Shield Pack</h1>
+        <p>Market Positioning Analysis Report for Proposed Price Change</p>
+    </div>
+
+    <div class="content">
+
+        <div class="section">
+            <h2>Executive Summary</h2>
+            <p>This report analyzes the competitive positioning of the Bulldog II 15mm Angled TRV and Lock Shield Pack based on a proposed price change from £14.68 to £10.99. The analysis shows a significant improvement in market competitiveness, moving the product from a mid-market position to the upper-competitive tier.</p>
+        </div>
+
+        <div class="section">
+            <h2>Current vs. Proposed Market Position</h2>
+            <div class="metric-grid">
+                <div class="metric-box">
+                    <p>Current Price</p>
+                    <div class="value">£14.68</div>
+                </div>
+                <div class="metric-box">
+                    <p>Current Position (Out of 18)</p>
+                    <div class="value">#11</div>
+                </div>
+                <div class="metric-box">
+                    <p>Proposed Price</p>
+                    <div class="value text-red-400">£10.99</div>
+                </div>
+                <div class="metric-box">
+                    <p>New Position (Out of 18)</p>
+                    <div class="value text-green-400">#4</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Key Insights & Competitive Edge</h2>
+            <ul class="key-insights-list">
+                <li><span class="text-red-400">Price Reduction:</span> The proposed price of £10.99 represents a price reduction of £3.69, which is a <span class="text-red-400">-25.1%</span> change.</li>
+                <li><span class="text-green-400">Position Improvement:</span> The product moves up <span class="text-green-400">7 positions</span>, becoming significantly more competitive.</li>
+                <li><span class="text-green-400">Market Dominance:</span> At £10.99, only <span class="text-green-400">3 competitors</span> would remain cheaper, meaning the product beats <span class="text-green-400">13 out of 17</span> competitors on price.</li>
+                <li><span class="text-green-400">Market Tier:</span> The positioning moves from mid-market to the <span class="text-green-400">upper-competitive tier</span>.</li>
+                <li><span class="text-green-400">Breathing Room:</span> The price maintains a small premium over the next cheapest competitor (£10.68) and a significant gap below, as the next most expensive competitor jumps to £11.00.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Competitive Analysis at £10.99</h2>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Competitor</th>
+                        <th>Price</th>
+                        <th>Position</th>
+                        <th>Stock Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="competitor-highlight">
+                        <td>gasproducts.co.uk</td>
+                        <td>£8.75</td>
+                        <td>#1</td>
+                        <td>In Stock</td>
+                    </tr>
+                    <tr class="competitor-highlight">
+                        <td>plumb2u.com</td>
+                        <td>£9.26</td>
+                        <td>#2</td>
+                        <td>In Stock</td>
+                    </tr>
+                    <tr class="competitor-highlight">
+                        <td>golita.co.uk</td>
+                        <td>£9.98</td>
+                        <td>#3</td>
+                        <td>In Stock</td>
+                    </tr>
+                    <tr class="you-highlight">
+                        <td>You (Proposed)</td>
+                        <td>£10.99</td>
+                        <td>#4</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>macdonald plumbingsupplies.com</td>
+                        <td>£10.68</td>
+                        <td>#4</td>
+                        <td>In Stock</td>
+                    </tr>
+                    <tr>
+                        <td>plumbingsuppliesdirect.co.uk</td>
+                        <td>£11.00</td>
+                        <td>#5</td>
+                        <td>Unknown</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <div class="cta-section">
+        <h3>Discuss the Next Steps for Your Pricing Strategy</h3>
+        <a href="https://meetings-eu1.hubspot.com/daniel-self" class="button btn-primary" target="_blank">Book a Meeting</a>
+    </div>
+
+    <div class="action-bar">
+        <button class="button btn-secondary" onclick="downloadReport()">Download Report</button>
+    </div>
+
+</div>
+
+<script>
+    function downloadReport() {
+        // Create a Blob containing the HTML content
+        const htmlContent = document.documentElement.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html' });
+        
+        // Create a temporary link element
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'Competitive_Analysis_Report.html';
+        
+        // Append link to body, click it, and remove it
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        
+        // Clean up the object URL
+        URL.revokeObjectURL(a.href);
+    }
+</script>
+
+</body>
+</html>
